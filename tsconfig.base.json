@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022", "DOM"],
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "sourceMap": true,
+    "strict": false,
+    "noImplicitAny": false,
+    "strictNullChecks": false,
+    "declaration": false,
+    "declarationMap": false,
+    "baseUrl": ".",
+    "paths": {
+      "@laundry/common": ["packages/common/src/index.ts"],
+      "@laundry/order-service": ["packages/order-service/src/index.ts"],
+      "@laundry/logistics-service": ["packages/logistics-service/src/index.ts"],
+      "@laundry/factory-service": ["packages/factory-service/src/index.ts"],
+      "@laundry/compensation-service": ["packages/compensation-service/src/index.ts"],
+      "@laundry/membership-service": ["packages/membership-service/src/index.ts"],
+      "@laundry/store-service": ["packages/store-service/src/index.ts"],
+      "@laundry/api-gateway": ["packages/api-gateway/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "dist"]
+}
